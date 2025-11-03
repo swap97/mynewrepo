@@ -6,3 +6,5 @@ p1 = f1.readlines()
 f1.close()
 
 print(p1[:5])
+
+print("This is the new line that is added")
